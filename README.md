@@ -1,2 +1,4 @@
 # flappyxmas-kitten
-game 
+GAME MADE BY RADIA 
+
+REFRESH THE WEB TO RESTART (SORRY ABOUT THAT) 
